@@ -97,12 +97,12 @@ no. 2, pp. 140–148, 2017.
 
 **2013**
 
-* J.N. Oliveira, M.A. Ferreira. <em>Alloy Meets the Algebra of Programming: A Case Study</em>. IEEE Transactions on Software Engineering, vol. 39, no. 3, pp. 305-326, March 2013, [doi:10.1109/TSE.2012.15](http://www.computer.org/csdl/trans/ts/2013/03/tts2013030305-abs.html).
+* J.N. Oliveira, M.A. Ferreira. <em>Alloy Meets the Algebra of Programming: A Case Study</em>. IEEE Transactions on Software Engineering, vol. 39, no. 3, pp. 305-326, March 2013, [doi:10.1109/TSE.2012.15](https://ieeexplore.ieee.org/document/6155724).
 * J.N. Oliveira. <em>Weighted automata as coalgebras in categories of matrices</em>. Journal paper. IJFSC Vol. 24, No. 6 (2013), 709-728, World Scientific Pub. Comp. [DOI: 10.1142/S0129054113400145](http://dx.doi.org/10.1142/S0129054113400145).
 * J.N. Oliveira. <a href="http://www.di.uminho.pt/~jno/ps/cehum13-en.pdf">On the <em>'A'</em> that links the <em>'M'</em>s of Maths, Music and Maps</a>. Contributed talk to the [2013 CEHUM Autumn Colloquium XV](http://cehum.ilch.uminho.pt/xvco) (Maths and Computer Science Panel), U.Minho, Braga, 21-23 November 2013.
 * J.N. Oliveira. [Calculating Risk in functional programming](http://www.di.uminho.pt/~jno/ps/wg21-70sl.pdf). Contributed talk to [IFIP WG 2.1 Meeting #70](http://www.cs.uu.nl/wiki/bin/view/IFIP21/Ulm#Technical_presentations_in_sched), Ulm, Germany, July 2013.
 * D. Murta and J.N. Oliveira. [Calculating fault propagation in functional programs](http://www.di.uminho.pt/~jno/ps/haslabtr201301.pdf). Technical Report TR-HASLab:01:2013, May 2013.
-* N. Macedo, H. Pacheco, A. Cunha, J.N. Oliveira. [Composing least-change lenses](http://journal.ub.tu-berlin.de/eceasst/article/view/868/862). In P. Stevens, J. Terwilliger, editors, [BX'13](http://bx-community.wikidot.com/bx2013:home), Electronic Communications of the EASST, 2013. ISSN 1863-2122.
+* N. Macedo, H. Pacheco, A. Cunha, J.N. Oliveira. [Composing least-change lenses](https://share.google/a5BDI2DvIrE4WESd9). In P. Stevens, J. Terwilliger, editors, [BX'13](http://bx-community.wikidot.com/bx2013:home), Electronic Communications of the EASST, 2013. ISSN 1863-2122.
 * J.N. Oliveira. <em>Computer-aided musicology: challenges and opportunities</em>. [Slides](https://www.di.uminho.pt/~jno/ps/tmat13.pdf) (in Portuguese). Contribution to the <em>Maths Afternoons</em> seminar series. Portuguese Mathematics Society (SPM), Braga, March 9th, 2013.
 
 **2012**
@@ -153,7 +153,7 @@ Academia Sinica, Taiwan, Technical Report No. TR-IIS-10-009, Dec. 16, 2010.
 * Paulo F. Silva, J.N. Oliveira.  ['Galculator': functional prototype of a Galois-connection based proof assistant](http://portal.acm.org/citation.cfm?id=1389456&amp;jmp=cit&amp;coll=portal&amp;dl=GUIDE&amp;CFID=39121848&amp;CFTOKEN=50253653#).  In <em>PPDP '08: Proceedings of the 10th international ACM SIGPLAN conference on Principles and practice of declarative programming</em>, pages 44-55, New York, NY, USA, 2008. ACM.
 * J.N. Oliveira.  [Transforming Data by Calculation](http://dx.doi.org/10.1007/978-3-540-88643-3_4).  In <em>GTTSE'07</em>, volume 5235 of <em>[LNCS](http://www.springerlink.com/content/105633/?p=1b30876b14cd424f9374435acab5fed4&amp;pi=0)</em>, pages 134-195.  Springer, 2008.
 * L.S. Barbosa, J.N. Oliveira, and A.M. Silva.  [Calculating Invariants as Coreflexive Bisimulations](http://dx.doi.org/10.1007/978-3-540-79980-1_7).  In <em>[AMAST'08](http://amast08.cs.uiuc.edu)</em>, [LNCS](http://www.springerlink.com/content/105633/?p=1b30876b14cd424f9374435acab5fed4&amp;pi=0) 5140: 83-99. Springer, 2008.
-* Shuling Wang, L.S. Barbosa, J.N. Oliveira.  [A Relational Model for Confined Separation Logic](http://www.computer.org/portal/web/csdl/doi/10.1109/TASE.2008.38).  In <em>[TASE 2008](http://seg.nju.edu.cn/tase08/)</em>, pages 263-270, Los Alamitos, CA, USA, 2008. IEEE Computer Society.
+* Shuling Wang, L.S. Barbosa, J.N. Oliveira.  [A Relational Model for Confined Separation Logic](https://ieeexplore.ieee.org/document/4549915).  In <em>[TASE 2008](http://seg.nju.edu.cn/tase08/)</em>, pages 263-270, Los Alamitos, CA, USA, 2008. IEEE Computer Society.
 * M.A. Ferreira, S.S. Silva, and J.N. Oliveira.  <em>Verifying Intel flash file system core specification.</em> Pages 54-71 in (J.S. Fitzgerald, P.G. Larsen, and S. Sahara, editors) <em>Modelling and Analysis in VDM: Proceedings of the Fourth VDM/Overture Workshop</em>. School of Computing Science, Newcastle University, 2008.  Technical Report [CS-TR-1099](http://www.cs.ncl.ac.uk/publications/trs/papers/1099.pdf).  [ Slides: [PDF](http://www.di.uminho.pt/~jno/ps/overture08sl.pdf) ]
 
 **2007**

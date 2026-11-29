@@ -401,4 +401,131 @@ There is a very worthwhile next step here: **trace the line from Boole → Peirc
 [5]: https://georgeboole.com/boole/work/boolebibliography/?utm_source=chatgpt.com "Bibliography of Boole's Published Works|His Work|| George Boole 200"
 [6]: https://plato.stanford.edu/archives/sum2014/entries/boole/?utm_source=chatgpt.com "George Boole (Stanford Encyclopedia of Philosophy/Summer 2014 Edition)"
 
+---
 
+**29-Nov 2026**:
+
+> Back in August 2016 I wrote an (incomplete) technical note, Monads arising from membership (https://www.di.uminho.pt/~jno/ps/haslabtr201602.pdf), where my last question was "Has this been studied (published) elsewhere?"
+
+(10 years later...) what can you tell  me about this question ?
+
+Ten years after **TR-HASLab:02:2016** (*Monads arising from membership*, May/August 2016), there is no widely known standalone paper or standard theory published under the exact title or label *"monads arising from membership."* However, the ideas sitting right next to that question have matured across several closely related threads in category theory, pointfree relational algebra, and functional programming.
+
+*(Note: I wasn't able to fetch the PDF directly at `di.uminho.pt` during this session, so this assessment draws on indexed metadata and the broader literature around your relational/monadic work.)*
+
+---
+
+### 1. Direct Answer: Published Elsewhere?
+
+* **No direct match by name:** The literature does not canonize a single, standard construction called "the membership monad." Standard monad constructions in category theory and semantics—such as free/forgetful adjunctions, Kleisli triples, continuation/codensity monads, and functor-induced monads—are usually organized around *monoids of endofunctors*, *algebraic theories*, or *effects/fibrations*, rather than starting directly from a membership relation $\in$ (or its generic/relator counterpart).
+* **Adjacent work that *did* get published:** Your closely related 2016–2018 relational programming line—such as *Programming from Metaphorisms* (arXiv:1709.09013 / *JLAMP* 94, 2018)—and later expository/foundational pieces like *Why Adjunctions Matter—A Functional Programmer Perspective* (LNCS / WADT 2022–2023) continued developing relational transposes, Galois connections, and how membership interacts with power-transpose and types.
+
+---
+
+### 2. Where "Membership" and "Monads" Intersect in the Literature
+
+Even if the exact phrasing *"monads arising from membership"* did not take hold as a standalone label, three established lines of work touch the same territory from different angles:
+
+| Research Thread | Core Mechanism | How It Relates to Membership & Monads |
+| --- | --- | --- |
+| **Pointfree Relations, Relators & Power-Transpose** | Transposing relations into collection-valued functions ($\Lambda$) and generalizing $\in$ via relators | Treats membership beyond sets/powerset to parametric/collective types, linking relational calculus with functional types. |
+| **Container & Polynomial Functor Monads** | Shapes and positions (`(∃s: S) (P s -> X)`) with monad structure on containers | Formalizes "being an element of a structure" via position/membership in a container, giving monads a structural/combinatorial reading. |
+| **Monadic Predicate & Fibration Liftings** | Lifting monads along fibrations (e.g., predicates/subobjects over a base category) | Connects membership/predicates ("holds for / belongs to") with how monads lift across structured categories. |
+
+---
+
+### 3. Why It Often Remains a Note Rather Than a Standard Monograph
+
+In relational and categorical programming, **membership** often acts as a *bridge* (connecting element-wise or relational views with pointfree or function-valued views, or cancelling a transpose) rather than being the sole generator of monad laws (unit and multiplication) on its own. Because a membership relation alone does not automatically fix a unique multiplication $\mu$ or unit $\eta$ without extra structure (such as a monoid, join/union, container composition, or adjunction), authors typically treat membership as one ingredient inside a larger relational, algebraic, or fibrational framework.
+
+---
+
+### 4. How You Might Follow Up Today
+
+If you want to dust off that August 2016 technical note and see how it fits into current work, two natural next steps stand out:
+
+1. **Reconstruct the exact constructions from your draft:** Share the main definitions or equations from `haslabtr201602.pdf` (for instance, the type of membership you used and how $\eta$ and $\mu$ were defined), and we can map each piece to standard categorical/relational terminology.
+2. **Compare against specific frameworks:** Check how your construction compares with container monads, relation algebras/allegories, or monad liftings on predicates/subobjects.
+
+> I am now attaching the PDF that you couldn't get from the address I wrote
+
+Having the full text of **TR-HASLab:02:2016** makes your exact setup and questions much clearer. In the note, you start from symmetric division $\frac{R}{S} = S\backslash R \cap S^\circ / R^\circ$, characterize power-object membership $\in_T$ by straightness ($\frac{\in_T}{\in_T} = \mathrm{id}$) and thickness ($\frac{R}{\in_T}$ entire for any $R$), obtain the transpose $\Gamma R = \frac{R}{\in_T}$ with universal property $f = \Gamma R \iff \in_T \cdot J f = R$, form the existential image $E_T$ and adjunction with $J$, and extract the monad $M_T = E_T \cdot J$ with $\mu_T = \Gamma(\in_T \cdot \in_T)$ and $\eta_T = \Gamma(\mathrm{id})$. Then in Sections 8–10 you move to relators, Hoogendijk's relator membership $R Y \cdot (\in \backslash X) = \in \backslash (Y \cdot X)$, the relaxations $\eta_T \subseteq \in \backslash \mathrm{id}$ and $\mu_T \subseteq \in \backslash (\in \cdot \in)$ (and (45)), and ask whether that is enough and unique, how it relates to monad-monad lifting (citing [6], Oliveira & Miraldo 2016), and whether this has been published elsewhere.
+
+I can only draw on the text you provided and what I already know from before this session—I cannot run web searches or verify whether new papers appeared after my knowledge cutoff, so treat anything beyond your PDF as unverified in the literature rather than an exhaustive 2016–2026 audit.
+
+---
+
+### 1. Where Your Constructions Sit in the Literature
+
+* **Power-object / transpose side (Sections 3–7):** Extracting a monad from an adjunction—and specifically from a power object / relational transpose—is well known in category theory and allegory theory (Freyd & Scedrov [2]; Bird & de Moor [1]; and your own earlier work with Rodrigues [7]). What makes your note distinctive is framing it explicitly around **membership $\in_T$**, symmetric division $\frac{R}{S}$, and the $T$-ordering $\sqsubseteq_T = \in_T \backslash \in_T$.
+
+
+* **Generic relator membership & non-uniqueness (Sections 8–10):** Hoogendijk's thesis [3] introduced relator membership via $R Y \cdot (\in \backslash X) = \in \backslash (Y \cdot X)$, and Manes [4] studied collection classes and monads. However, taking *arbitrary* relators with membership (like finite lists with `elems`) and looking for $\eta$ and $\mu$ via inclusions $\eta \subseteq \in \backslash \mathrm{id}$ and $\mu \subseteq \in \backslash (\in \cdot \in)$ does **not** in general give a unique monad—or even a monad without extra structure—because $\in \backslash \mathrm{id}$ admits multiple inhabitants (for instance, on lists, singleton `[a]` vs. repeated `[a, a]` both sit inside `elems \ id`). That non-uniqueness is why power-object membership is so much tighter than generic relator membership.
+
+
+* **Monad-monad lifting & "keep definition, change category" (Section 10):** You flagged the connection to monad-monad lifting and your 2016 JLAMP paper with Vitor Miraldo [6]. In general, monad liftings (e.g., along fibrations, predicates, or adjunctions/relators) typically require extra compatibility/Beck-Chevalley or distributive/lifting conditions rather than following from a membership relation alone.
+
+
+
+---
+
+### 2. Why This Specific Angle Often Stays an "In-Between" Note
+
+Your note sits right at the junction of three traditions that usually use different primitives:
+
+* **Allegories & power objects** focus on relational axioms, tabulations/power objects, and order-enriched Kleisli categories.
+
+
+* **Relators & generic data types** focus on functorial/relational shape preservation and data-type laws rather than starting from $\in$ as a monad generator.
+
+
+* **Monad theory** usually starts from an endofunctor plus $\eta, \mu$, an adjunction, or an algebraic/equational theory.
+
+
+
+Because membership $\in$ alone constrains *what counts as an element* rather than *how elements are collected, duplicated, or flattened* (which is why $\eta \subseteq \in \backslash \mathrm{id}$ and $\mu \subseteq \in \backslash (\in \cdot \in)$ are **inequalities/upper bounds**, not equations), turning relator membership into a monad requires choosing a specific discipline or algebraic structure—which is likely why no single "membership monad" theorem became standard textbook fare.
+
+---
+
+### 3. Where Your Draft Leaves Off (Section 10)
+
+Your note stops right at the most interesting open spot in Section 10: testing whether relator properties plus (44)/(45) and the bounds $\eta \subseteq \in \backslash \mathrm{id}$, $\mu \subseteq \in \backslash (\in \cdot \in)$ can ever pin down $\eta$ and $\mu$ (up to isomorphism or order), and checking Manes [4] Proposition 5.6 alongside your lifting question.
+
+If you'd like to pick this up from where you left off in August 2016, we can work through one of the pending questions in Section 10—for example, testing your list counterexample against $\eta \subseteq \in \backslash \mathrm{id}$ and $\mu \subseteq \in \backslash (\in \cdot \in)$ to see exactly where uniqueness fails.
+
+>  Let us do it.
+
+Let's test Section 10's question on the finite-list counterexample you already flagged in Sections 5, 8, and 9 (`T X = X*`, with membership `elems` / $\in$ and relational relator extension).
+
+### 1. What the Bounds $\eta \subseteq \in \backslash \mathrm{id}$ and $\mu \subseteq \in \backslash (\in \cdot \in)$ Allow on Lists
+
+In your Section 9 setup, a relation $U : A \to B$ satisfies $U \subseteq \in \backslash R$ iff $\in \cdot U \subseteq R$, i.e., pointwise: every member of $U\,a$ is $R$-related to $a$.
+
+* **For $\eta : A \to A^*$:** $\eta \subseteq \in \backslash \mathrm{id}$ means $\langle \forall x : x \in \mathrm{elems}\,(\eta\,a) : x = a \rangle$ — every element inside $\eta\,a$ must equal $a$. That rules out putting foreign elements into $\eta\,a$, **not** choosing the shape/multiplicity: `[a]`, `[a, a]`, or any list of $k$ copies of $a$ all satisfy the upper bound (while `[]` also satisfies the universal quantification vacuously, though it fails unit/return expectations).
+
+
+* **For $\mu : (A^*)^* \to A^*$:** $\mu \subseteq \in \backslash (\in \cdot \in)$ means $\langle \forall x : x \in \mathrm{elems}\,(\mu\,xss) : \langle \exists xs : xs \in \mathrm{elems}\,xss : x \in \mathrm{elems}\,xs \rangle \rangle$ — every element of $\mu\,xss$ must appear in at least one inner list $xs$ of $xss$. Again, this constrains *which* elements can appear, **not** their order or multiplicity (for instance, `concat` flattens `[[1, 2], [2, 3]]` to `[1, 2, 2, 3]`, while a dedup-flattening function `[1, 2, 3]` or reversed/reordered flattening also sits inside $\in \backslash (\in \cdot \in)$).
+
+
+
+### 2. Why Relator Membership + (44)/(45) Does Not Force Uniqueness
+
+In your note, **power-object membership** ($\in_T$) pins down $\eta_T = \Gamma(\mathrm{id}) = \frac{\mathrm{id}}{\in_T}$ and $\mu_T = \Gamma(\in_T \cdot \in_T) = \frac{\in_T \cdot \in_T}{\in_T}$ uniquely because $\in_T$ is both **straight** ($\frac{\in_T}{\in_T} = \mathrm{id}$, giving indirect equality / antisymmetry on $T$-objects) and **thick** ($\frac{R}{\in_T}$ entire for any $R$).
+
+For a general relator with membership (Hoogendijk [3], equation (43)/(44)/(45)):
+
+1. **Straightness fails for lists:** `elems` is not straight because distinct lists like `[a]` and `[a, a]` have the exact same set of members, so $\frac{\in}{\in}$ is not $\mathrm{id}$. Without straightness, you do not get indirect equality of containers from membership alone.
+
+
+2. **Upper bounds do not determine $\eta$ and $\mu$:** Turning $\eta \subseteq \in \backslash \mathrm{id}$ and $\mu \subseteq \in \backslash (\in \cdot \in)$ into a monad requires picking specific choices (such as `wrap` / `singleton` and `concat`) and imposing the **monad laws** ($\mu \cdot \eta = \mathrm{id} = \mu \cdot T\eta$ and associativity $\mu \cdot \mu = \mu \cdot T\mu$). Even then, in a purely relational/order setting, multiple monad structures can satisfy the same membership bounds unless you add further structure (such as free-monoid / functoriality constraints, naturality, or order-enrichment laws).
+
+
+
+### 3. How This Points Toward the Other Two Questions in Section 10
+
+* **Manes [4] (Proposition 5.6):** Manes studies collection classes and monads where collection operations/monads are structured rather than given purely by a bare membership relation—so comparing his Proposition 5.6 is really about seeing *what extra algebraic/collection structure* bridges "has a membership/element relation" and "forms a monad."
+
+
+* **Monad-monad lifting [6]:** When you move from a base category/monad or change categories/order structure (as in your paper with Miraldo [6]), lifting a monad along a functor/fibration/relator typically requires checking compatibility conditions on unit and multiplication (and/or lax/oplax structure) rather than relying on membership alone.
+
+If you want to keep going with this calculation, we can either check the monad laws on a concrete example like `concat` + `singleton` in your relational notation, or examine how the $\sqsubseteq_T = \in_T \backslash \in_T$ preorder behaves on lists versus powersets.

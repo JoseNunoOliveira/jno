@@ -2,6 +2,8 @@
 
 **2026**
 
+* J.N. Oliveira. Quantamorphisms and Quantum Program Calculi. Seminars on Physics of Information, 2026 Series. U.Minho, 6th November 2026 ([Slides](https://www.di.uminho.pt/~jno/ps/mef-sem26sl.pdf)).
+
 * Cláudia Faria, Patrícia Bastos and J.N. Oliveira. [Formal foundations for the Pocket+ algorithm: the RLE component](./paper.pdf). Presented at [INForum 2026](https://inforum.pt/index), UNL-FCT, Lisbon.
 
 * J.N. Oliveira. [From Categories to HPC Code — a Path for Correctness?](https://www.di.uminho.pt/~jno/ps/shonan26sl.pdf). Contributed talk to [Shonan Meeting #249](https://shonan.nii.ac.jp/seminars/249/), Shonan Village Center (Japan), 17-22 May 2026.
